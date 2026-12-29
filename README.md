@@ -21,7 +21,12 @@ I enjoy working with data, creating dashboards, analyzing business trends and co
 - [Smart Procurement Analysis](https://github.com/amit-patil-data/Smart-Procurement-Analysis) – Excel Dashboard with 10,000 Purchase Orders.
 - 🛒 [E-Commerce Sales Analysis](https://github.com/amit-patil-data/E-Commerce-Sales-Analysis) – Analyzed sales data to identify revenue trends, top-performing products, customer behavior, and business insights.
 - 🚀 Turning Data into Insights | 📈 Building Interactive Dashboards | 💡 Solving Real-World Business Problems
+  
+## 📬 Connect With Me
 
+- 📧 Email: AMITPATIL200117@GMAIL.COM
+- 🐙 GitHub: https://github.com/amit-patil-data
+-  📱 Phone: +91 8459929099
 - **E-Commerce Sales Analysis** – Excel
 - **Smart Procurement Analysis** – Excel
 - **Sales Performance Dashboard** – Power BI
