@@ -23,18 +23,6 @@ I enjoy working with data, creating dashboards, analyzing business trends and co
 - * 🏪 [Retail Performance – Executive Command Center](https://github.com/amit-patil-data/Retail-Performance-Executive-Dashboard)** – Interactive Excel Dashboard analyzing sales, profit, monthly trends, category performance and product returns.
 - 🚀 Turning Data into Insights | 📈 Building Interactive Dashboards | 💡 Solving Real-World Business Problems
   
-## 📬 Connect With Me
-
-- 📧 Email: AMITPATIL200117@GMAIL.COM
-- 🐙 GitHub: https://github.com/amit-patil-data
--  📱 Phone: +91 8459929099
-- **E-Commerce Sales Analysis** – Excel
-- **Smart Procurement Analysis** – Excel
-- **Sales Performance Dashboard** – Power BI
-- **SQL Data Analysis Projects** – SQL
-
-_Project files and detailed documentation will be added as they are completed._
-
 ## 🎯 Career Objective
 
 Seeking an entry-level opportunity as a Data Analyst or MIS Analyst where I can apply my analytical skills, learn new technologies and contribute to business decisions.
@@ -42,4 +30,7 @@ Seeking an entry-level opportunity as a Data Analyst or MIS Analyst where I can 
 ## 📫 Connect With Me
 
 - **GitHub:** https://github.com/amit-patil-data
+-  📧 Email: AMITPATIL200117@GMAIL.COM
+- 🐙 GitHub: https://github.com/amit-patil-data
+-  📱 Phone: +91 8459929099
 - **Location:** Pune, Maharashtra, India
