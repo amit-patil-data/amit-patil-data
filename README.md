@@ -20,6 +20,7 @@ I enjoy working with data, creating dashboards, analyzing business trends and co
 ## 📊 My Projects
 - [Smart Procurement Analysis](https://github.com/amit-patil-data/Smart-Procurement-Analysis) – Excel Dashboard with 10,000 Purchase Orders.
 - 🛒 [E-Commerce Sales Analysis](https://github.com/amit-patil-data/E-Commerce-Sales-Analysis) – Analyzed sales data to identify revenue trends, top-performing products, customer behavior, and business insights.
+- * 🏪 [Retail Performance – Executive Command Center](https://github.com/amit-patil-data/Retail-Performance-Executive-Dashboard)** – Interactive Excel Dashboard analyzing sales, profit, monthly trends, category performance and product returns.
 - 🚀 Turning Data into Insights | 📈 Building Interactive Dashboards | 💡 Solving Real-World Business Problems
   
 ## 📬 Connect With Me
