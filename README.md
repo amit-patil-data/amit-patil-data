@@ -24,7 +24,6 @@ I enjoy working with data, creating dashboards, analyzing business trends and co
   
 - 🏪 [Retail Performance – Executive Command Center](https://github.com/amit-patil-data/Retail-Performance-Executive-Dashboard)** – Interactive Excel Dashboard analyzing sales, profit, monthly trends, category performance and product returns.
 
-  
   👥 [HR Workforce Intelligence & Employee Retention Analysis](https://github.com/amit-patil-data/HR-Workforce-Intelligence) – Excel and SQL project analyzing 20,000 synthetic employee records, attrition trends, interactive HR dashboards, KPIs and employee retention strategies.
   
 - 🚀 Turning Data into Insights | 📈 Building Interactive Dashboards | 💡 Solving Real-World Business Problems
